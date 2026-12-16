@@ -1,0 +1,23 @@
+{
+  "verified": "2026-12-16",
+  "source": "https://yandex.ru/maps/org/gruming/101802704246/",
+  "name": "Груминг",
+  "address": "Москва, Коммунарка, проспект Куприна, 24, корп. 1",
+  "phone": "+7 (909) 942-64-19",
+  "hours": "Ежедневно 10:00–22:00",
+  "confirmedFeatures": [
+    "Зоосалон, зоопарикмахерская"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/21009421/2a000001a0c84eece3e314d15dc42d5770ab/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/18069142/2a000001a0cf12338301b23412eec97b3828/XXL_height"
+    }
+  ],
+  "logo": null,
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
